@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editeur>Presses Univ</editeur>
+<annee>2018</annee>
+<categorie>Informatique</categorie>
+<exemplaires>12</exemplaires>
+</livre>
+
+
+<livre langue="en">
+<isbn>978-0-1234-5678-9</isbn>
+<titre>Advanced Mathematics</titre>
+<auteurs>
+<auteur>Mary Smith</auteur>
+<auteur>Alan Turing</auteur>
+</auteurs>
+<editeur>Global Math Press</editeur>
+<annee>2020</annee>
+<categorie>Mathématiques</categorie>
+<exemplaires>5</exemplaires>
+</livre>
+
+
+<livre langue="fr">
+<isbn>978-1-86197-876-9</isbn>
+<titre>Physique pour ingénieurs</titre>
+<auteurs>
+<auteur>Fatou Ndiaye</auteur>
+</auteurs>
+<editeur>ScienceEditions</editeur>
+<annee>2015</annee>
+<categorie>Physique</categorie>
+<exemplaires>8</exemplaires>
+</livre>
+
+
+<livre langue="fr">
+<isbn>978-3-16-148410-0</isbn>
+<titre>Histoire contemporaine</titre>
+<auteurs>
+<auteur>Oumar Cissé</auteur>
+</auteurs>
+<editeur>HistoPress</editeur>
+<annee>2005</annee>
+<categorie>Histoire</categorie>
+<exemplaires>3</exemplaires>
+</livre>
+
+
+<livre langue="ar">
+<isbn>978-0-306-40615-7</isbn>
+<titre>أدب معاصر</titre>
+<auteurs>
+<auteur>Leïla Ben</auteur>
+<auteur>Ali Hassan</auteur>
+</auteurs>
+<editeur>ArabicaBooks</editeur>
+<annee>2012</annee>
+<categorie>Littérature</categorie>
+<exemplaires>7</exemplaires>
+</livre>
+
+
+</catalogue>

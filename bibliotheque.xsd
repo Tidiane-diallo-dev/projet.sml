@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+</xs:sequence>
+<!-- langue en attribut obligatoire -->
+<xs:attribute name="langue" type="LangueType" use="required"/>
+</xs:complexType>
+
+
+<xs:element name="catalogue">
+<xs:complexType>
+<xs:sequence>
+<xs:element name="livre" type="LivreType" minOccurs="1" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+</xs:element>
+
+
+<!-- Etudiant type -->
+<xs:complexType name="EtudiantType">
+<xs:sequence>
+<xs:element name="matricule" type="MatriculeType"/>
+<xs:element name="nomPrenom" type="xs:string">
+<xs:simpleType>
+<xs:restriction base="xs:string">
+<xs:minLength value="2"/>
+<xs:maxLength value="50"/>
+</xs:restriction>
+</xs:simpleType>
+</xs:element>
+<xs:element name="email" type="EmailType"/>
+<xs:element name="filiere" type="FiliereType"/>
+<xs:element name="niveau" type="NiveauType"/>
+</xs:sequence>
+</xs:complexType>
+
+
+<xs:element name="etudiants">
+<xs:complexType>
+<xs:sequence>
+<xs:element name="etudiant" type="EtudiantType" minOccurs="1" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+</xs:element>
+
+
+<!-- Emprunt type -->
+<xs:complexType name="EmpruntType">
+<xs:sequence>
+<xs:element name="numeroEmprunt" type="EmpruntNumType"/>
+<xs:element name="isbn" type="ISBNType"/>
+<xs:element name="matricule" type="MatriculeType"/>
+<xs:element name="dateEmprunt" type="xs:date"/>
+<xs:element name="dateRetourPrevue" type="xs:date"/>
+<xs:element name="statut">
+<xs:simpleType>
+<xs:restriction base="xs:string">
+<xs:enumeration value="EnCours"/>
+<xs:enumeration value="Retourné"/>
+<xs:enumeration value="EnRetard"/>
+</xs:restriction>
+</xs:simpleType>
+</xs:element>
+</xs:sequence>
+</xs:complexType>
+
+
+<xs:element name="emprunts">
+<xs:complexType>
+<xs:sequence>
+<xs:element name="emprunt" type="EmpruntType" minOccurs="1" maxOccurs="unbounded"/>
+</xs:sequence>
+</xs:complexType>
+</xs:element>
+
+
+</xs:schema>

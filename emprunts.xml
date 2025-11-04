@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emprunts xmlns="http://example.com/bibliotheque">
+<emprunt>
+<numeroEmprunt>EMP-000001</numeroEmprunt>
+<isbn>978-1-4028-9462-6</isbn>
+<matricule>ETU-00001</matricule>
+<dateEmprunt>2025-10-20</dateEmprunt>
+<dateRetourPrevue>2025-11-03</dateRetourPrevue>
+<statut>EnRetard</statut>
+</emprunt>
+
+
+<emprunt>
+<numeroEmprunt>EMP-000002</numeroEmprunt>
+<isbn>978-0-1234-5678-9</isbn>
+<matricule>ETU-00002</matricule>
+<dateEmprunt>2025-10-25</dateEmprunt>
+<dateRetourPrevue>2025-11-08</dateRetourPrevue>
+<statut>EnCours</statut>
+</emprunt>
+
+
+<emprunt>
+<numeroEmprunt>EMP-000003</numeroEmprunt>
+<isbn>978-3-16-148410-0</isbn>
+<matricule>ETU-00004</matricule>
+<dateEmprunt>2025-10-28</dateEmprunt>
+<dateRetourPrevue>2025-11-11</dateRetourPrevue>

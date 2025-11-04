@@ -1,0 +1,65 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+<xs:minInclusive value="0"/>
+<xs:maxInclusive value="100"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+<!-- Matricule étudiant ETU-XXXXX -->
+<xs:simpleType name="MatriculeType">
+<xs:restriction base="xs:string">
+<xs:pattern value="ETU-\d{5}"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+<!-- Emprunt numéro EMP-XXXXXX -->
+<xs:simpleType name="EmpruntNumType">
+<xs:restriction base="xs:string">
+<xs:pattern value="EMP-\d{6}"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+<!-- Email simple validation -->
+<xs:simpleType name="EmailType">
+<xs:restriction base="xs:string">
+<xs:pattern value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+<!-- Filiere free string -->
+<xs:simpleType name="FiliereType">
+<xs:restriction base="xs:string">
+<xs:minLength value="2"/>
+<xs:maxLength value="100"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+<!-- Niveau enum -->
+<xs:simpleType name="NiveauType">
+<xs:restriction base="xs:string">
+<xs:enumeration value="L1"/>
+<xs:enumeration value="L2"/>
+<xs:enumeration value="L3"/>
+<xs:enumeration value="M1"/>
+<xs:enumeration value="M2"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+<!-- Catégorie livre -->
+<xs:simpleType name="CategorieLivreType">
+<xs:restriction base="xs:string">
+<xs:enumeration value="Informatique"/>
+<xs:enumeration value="Mathématiques"/>
+<xs:enumeration value="Physique"/>
+<xs:enumeration value="Littérature"/>
+<xs:enumeration value="Histoire"/>
+</xs:restriction>
+</xs:simpleType>
+
+
+</xs:schema>

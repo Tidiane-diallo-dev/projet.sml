@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etudiants xmlns="http://example.com/bibliotheque">
+<etudiant>
+<matricule>ETU-00001</matricule>
+<nomPrenom>Amadou Tidiane Diallo</nomPrenom>
+<email>amadou.diallo@univ.sn</email>
+<filiere>Informatique</filiere>
+<niveau>L3</niveau>
+</etudiant>
+
+
+<etudiant>
+<matricule>ETU-00002</matricule>
+<nomPrenom>Fatou Sall</nomPrenom>
+<email>fatou.sall@univ.sn</email>
+<filiere>Mathématiques</filiere>
+<niveau>M1</niveau>
+</etudiant>
+
+
+<etudiant>
+<matricule>ETU-00003</matricule>
+<nomPrenom>Ousmane Ba</nomPrenom>
+<email>ousmane.ba@univ.sn</email>
+<filiere>Physique</filiere>
+<niveau>L2</niveau>
+</etudiant>
+
+
+<etudiant>
+<matricule>ETU-00004</matricule>
+<nomPrenom>Leïla Ben</nomPrenom>
+<email>leila.ben@univ.sn</email>
+<filiere>Littérature</filiere>
+<niveau>L1</niveau>
+</etudiant>
+</etudiants>
